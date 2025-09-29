@@ -1,0 +1,10 @@
+DOCUMENTAÇÃO DO GIN DO GOLANG:
+https://gin-gonic.com/en/docs/quickstart/
+
+comecei o projeto com :
+    go mod init go-gin
+    go get -u github.com/gin-gonic/gin
+
+depois só coloquei para rodar com 
+    go run main.go
+
